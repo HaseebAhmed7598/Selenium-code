@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Test The Functionality of form By entering the Valif=d input in all Fields","28945","Verify the Functionality of Student Registratiojn Form","","Sat Jun 28 13:21:08 PKT 2025","passed","Sat Jun 28 13:21:37 PKT 2025","","Assignment3_RegistrationForm","",""
+"open the URL of DEMO QA Website","5774","Open URL","","Sat Jun 28 13:20:54 PKT 2025","passed","Sat Jun 28 13:21:00 PKT 2025","","Assignment3_RegistrationForm","",""
+"","2","test_logout","","Mon May 12 18:56:46 PKT 2025","broken","Mon May 12 18:56:46 PKT 2025","","loginPageusingpytest_test","",""
+"This  is for thr description of the login scenario ","10693","Verify Google Homepage Title","","Mon May 12 18:56:24 PKT 2025","passed","Mon May 12 18:56:35 PKT 2025","","loginPageusingpytest_test","",""
